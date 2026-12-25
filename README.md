@@ -1,4 +1,4 @@
-# 💿 VinylWall — Interactive Live Vinyl Wallpaper (macOS & Windows)
+# 💿 VinylWall - Interactive Live Vinyl Wallpaper (macOS & Windows)
 
 Turn your desktop into a warm, lived-in vinyl corner that reacts to your music in real time—sitting quietly behind your desktop icons with zero clutter.
 
